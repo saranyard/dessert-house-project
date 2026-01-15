@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brownies</title>
+    <link rel="stylesheet" href="brownies.css">
+    <script src="dessert script.js" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inria+Sans:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <figure>
+                <img src="images/Group 8.png" alt="no img" onclick="homepage()">
+                <figcaption>The Dessert House</figcaption>
+            </figure>
+            <ul class="menu">
+                <li onclick="aboutus()">About Us </li>
+                <li>Desserts
+                    <ul class="dropdown">
+                        <li onclick="desserts()">All Desserts</li>
+                        <li onclick="pastry()">Pastry</li>
+                        <li onclick="brownies()">Brownies</li>
+                        <li onclick="tart()">Tart</li>
+                        <li onclick="teacake()">Tea Cake</li>
+                        <li onclick="cupcake()">Cup Cake</li>
+                        <li onclick="jarcake()">Jar Cake</li>
+                        <li onclick="combos()">Combos</li>
+
+                    </ul>
+                </li>
+                <li onclick="contact()">Contact</li>
+                <li>
+                    <ul class="menu1">
+                        <li class="search-item">
+                            <div class="search-box">
+                                <input type="search" placeholder="Search" id="searchInput">
+                                <span class="icon"><img src="images/icon.png" alt="no img"></span>
+
+                                <!-- Dropdown -->
+                                <div class="search-dropdown" id="searchDropdown">
+                                    <div class="column">
+                                        <p onclick="brownies()">Brownies</p>
+                                        <p onclick="cupcake()">Cub Cake</p>
+                                        <p onclick="teacake()">Tea Cake</p>
+                                    </div>
+                                    <div class="column">
+                                        <p onclick="pastry()">Pastry</p>
+                                        <p onclick="tart()">Tart</p>
+                                        <p onclick="jarcake()">Jar Cake</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+
+                </li>
+                <button class="log" id="openPopup">log In / Sign Up</button>
+            </ul>
+
+
+        </nav>
+    </header>
+
+
+    
+
+    <!-- login pop up code starts here -->
+
+    <div class="overlay" id="overlay"></div>
+
+    <div class="popup" id="popup">
+        <span class="closebtn" id="closebtn">×</span>
+
+        <h1>Login / Sign Up</h1>
+
+        <input type="email" placeholder="Enter Email ID" id="userinput">
+
+        <p class="toggle">
+            <span id="withMobile">With Mobile</span>
+            <span id="withEmail" style="display:none;">With Email</span>
+        </p>
+
+        <button class="withbtn" id="withbtn">Get OTP →</button>
+
+        <p class="terms">
+            By continuing I agree to The Dessert House's
+            Terms and Conditions and Privacy Policy.
+        </p>
+    </div>
+
+
+
+
+    <!-- login pop up code ends here -->
+
+
+
+  
+
+
+
+<div class="grid">
+        <h1 class="title">Brownies</h1>
+    
+
+        <div class="card">
+            <div class="imgcontainer">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-AAA (2).png" alt="no img"
+                    class="img default">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-CCC (2).png" alt="no img"
+                    class="img hover">
+            </div>
+            <div class="text">
+                <h1>
+                    Kitkat Brownie</h1>
+                <h2 class="price">Rs. 119/-</h2>
+                <button onclick="orderonline()" class="order-btn">Order Online</button>
+            </div>
+        </div>
+
+
+
+        <div class="card">
+            <div class="imgcontainer">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-AAA (1).png" alt="no img"
+                    class="img default">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-CCC (1).png" alt="no img"
+                    class="img hover">
+            </div>
+            <div class="text">
+                <h1>
+                   Classic Walnut Brownie</h1>
+                <h2 class="price">Rs. 119/-</h2>
+                <button onclick="orderonline()" class="order-btn">Order Online</button>
+            </div>
+        </div>
+
+
+        
+        <div class="card">
+            <div class="imgcontainer">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-AAA.png" alt="no img"
+                    class="img default">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-CCC.png" alt="no img"
+                    class="img hover">
+            </div>
+            <div class="text">
+                <h1>
+                   Double Chocolate Brownie</h1>
+                <h2 class="price">Rs. 119/-</h2>
+                <button onclick="orderonline()" class="order-btn">Order Online</button>
+            </div>
+        </div>
+
+
+        
+        <div class="card">
+            <div class="imgcontainer">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-AAA (2).png" alt="no img"
+                    class="img default">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-CCC (2).png" alt="no img"
+                    class="img hover">
+            </div>
+            <div class="text">
+                <h1>
+                    Kitkat Brownie</h1>
+                <h2 class="price">Rs. 119/-</h2>
+                <button onclick="orderonline()" class="order-btn">Order Online</button>
+            </div>
+        </div>
+
+
+
+        <div class="card">
+            <div class="imgcontainer">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-AAA (1).png" alt="no img"
+                    class="img default">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-CCC (1).png" alt="no img"
+                    class="img hover">
+            </div>
+            <div class="text">
+                <h1>
+                   Classic Walnut Brownie</h1>
+                <h2 class="price">Rs. 119/-</h2>
+                <button onclick="orderonline()" class="order-btn">Order Online</button>
+            </div>
+        </div>
+
+
+        
+        <div class="card">
+            <div class="imgcontainer">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-AAA.png" alt="no img"
+                    class="img default">
+                <img src="images/Property 1=enchanting-butterscotch-pastries-past0213butt-CCC.png" alt="no img"
+                    class="img hover">
+            </div>
+            <div class="text">
+                <h1>
+                   Double Chocolate Brownie</h1>
+                <h2 class="price">Rs. 119/-</h2>
+                <button onclick="orderonline()" class="order-btn">Order Online</button>
+            </div>
+        </div>
+
+
+
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <footer class="footer">
+        <!-- <h3 class="quick-links">Quick links</h3> -->
+        <img src="images/wave.png" alt="no img" class="waveimg">
+        <!-- <div class="footer-wave"></div> -->
+
+
+
+        <div class="footer-content">
+
+            <!-- Logo -->
+            <div class="footer-col logo">
+                <img src="images/Group 8.png" alt="logo" onclick="homepage()">
+                <h2>The Dessert House</h2>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Links 1 -->
+            <div class="footer-col">
+                <p onclick="aboutus()">About Us</p>
+                <p onclick="desserts()">Desserts</p>
+                <p onclick="contact()">Contact</p>
+                <p onclick="blogs()">Blogs</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Links 2 -->
+            <div class="footer-col">
+                <p onclick="faq()">FAQ</p>
+                <p onclick="privacypolicy()">Privacy Policy</p>
+                <p onclick="tandc()">Terms and Conditions</p>
+                <p onclick="refund()">Refund Policy</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <!-- Contact -->
+            <div class="footer-col contact">
+                <p><i class="fa-solid fa-phone"></i> +91 987 654 3210</p>
+                <p><i class="fa-solid fa-envelope"></i> Contact@thedesserthouse.in</p>
+
+                <div class="social">
+                    <i class="fa-brands fa-youtube youtube"></i>
+                    <i class="fa-brands fa-facebook facebook"></i>
+                    <i class="fa-brands fa-instagram instagram"></i>
+                </div>
+            </div>
+
+        </div>
+
+
+    </footer>
+    <p class="footp">2024@thedesserthousein</p>
+<!-- 
+    <div class="fi">
+        <div class="footimg"></div>
+        <button onclick="orderonline()">Order Online</h1>
+    </div> -->
+
+
+
+
+
+
+</body>
+
+</html>
+
+
+
+
+
+</body>
+
+</html>
